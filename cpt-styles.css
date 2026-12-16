@@ -66,6 +66,60 @@ body{background-color:#fff;background-image:url("../img/TealAquaWaveBackground.p
 #wrapper #navigation>ul>li>ul>li:hover{background:var(--aqua)}
 #wrapper #navigation>ul>li>ul>li:hover>a{color:var(--cedar-green) !important;text-decoration:none}
 
+#wrapper #container #secondary_navigation{display:block !important;clear:both;width:100%;
+  margin:0 auto 18px;text-align:center}
+#wrapper #container #secondary_navigation>ul{display:flex;justify-content:center;flex-wrap:wrap;
+  gap:8px;margin:0;padding:0;list-style:none}
+#wrapper #container #secondary_navigation>ul>li{float:none;border:0;margin:0;padding:0}
+#wrapper #container #secondary_navigation>ul>li>a{display:inline-block;padding:7px 12px;
+  border:1px solid var(--sage);border-radius:8px;background:rgba(255,255,255,.82);
+  color:var(--cedar-green) !important;font-size:14px;text-decoration:none}
+#wrapper #container #secondary_navigation>ul>li>a:hover,
+#wrapper #container #secondary_navigation>ul>li>a:focus-visible{background:var(--aqua);text-decoration:none}
+
+#wrapper #header #top_nav_bar{top:12px;right:12px;z-index:90;height:auto;min-height:36px;
+  max-width:calc(100% - 24px);padding:6px 12px;background:var(--forest-green) !important;
+  border:1px solid rgba(255,255,255,.28);border-radius:0 0 12px 12px;
+  box-shadow:0 4px 12px rgba(var(--cedar-green-rgb),.2);box-sizing:border-box}
+#wrapper #header #top_nav_bar a,
+#wrapper #header #top_nav_bar ul li a,
+#wrapper #header #top_nav_bar #manage_menu li,
+#wrapper #header #top_nav_bar #manage_menu #sub ul li a{color:#fff !important}
+#wrapper #header #top_nav_bar a:hover,
+#wrapper #header #top_nav_bar #manage_menu #sub ul li a:hover{color:var(--cedar-green) !important}
+#wrapper #header #top_nav_bar #manage_menu #sub{top:100%;right:0;min-width:220px;
+  padding:6px;background:var(--sand);border:1px solid var(--sage);border-radius:12px;
+  box-shadow:0 8px 18px rgba(var(--cedar-green-rgb),.22);overflow:hidden}
+#wrapper #header #top_nav_bar #manage_menu #sub ul{margin:0;padding:0;list-style:none}
+#wrapper #header #top_nav_bar #manage_menu #sub ul li{margin:0;padding:0;border:0;border-radius:7px}
+#wrapper #header #top_nav_bar #manage_menu #sub ul li a{display:block;padding:9px 12px;
+  color:var(--cedar-green) !important;border-radius:7px}
+#wrapper #header #top_nav_bar #manage_menu #sub ul li:hover{background:var(--aqua)}
+
+#wrapper .sm-menu{background:transparent}
+#wrapper #mobile-admin-trigger,#wrapper #mobile-nav-trigger{top:12px;z-index:110;
+  display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;
+  background:var(--forest-green);border:1px solid rgba(255,255,255,.35);border-radius:12px;
+  box-shadow:0 4px 12px rgba(var(--cedar-green-rgb),.24);box-sizing:border-box}
+#wrapper #mobile-admin-trigger{right:12px}
+#wrapper #mobile-nav-trigger{left:12px}
+#wrapper #mobile-admin-trigger #mobile-admin-trigger-icon,
+#wrapper #mobile-nav-trigger #mobile-nav-trigger-icon{color:#fff;font-size:26px;line-height:1}
+#wrapper #mobile-admin-trigger:hover,#wrapper #mobile-nav-trigger:hover{background:var(--cedar-green)}
+#wrapper .sm-menu #sm-admin-menu{width:min(300px,85vw);padding:0 0 24px;
+  background:var(--sand);border-left:1px solid var(--sage);
+  box-shadow:-8px 0 24px rgba(var(--cedar-green-rgb),.2)}
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container{color:var(--cedar-green)}
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container>span.admin-menu-header,
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container li.admin-menu-group{
+  padding:12px 16px;background:var(--cedar-green);color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.18)}
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container a{padding:10px 16px;
+  color:var(--cedar-green);border-bottom:1px solid rgba(var(--cedar-green-rgb),.1)}
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container a:hover,
+#wrapper .sm-menu #sm-admin-menu li.admin-menu-container a:focus-visible{
+  background:var(--aqua);color:var(--cedar-green);text-decoration:none}
+
 #wrapper .sm-menu #sm-navigation{background-color:var(--sand)}
 #wrapper .sm-menu #sm-navigation:before{background:var(--cedar-green);color:var(--sand)}
 #wrapper #sm-navigation ul#sm-main_navigation>li>a,
