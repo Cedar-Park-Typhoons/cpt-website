@@ -16,7 +16,7 @@
   --ink:#263d36;
 }
 
-body{background-color:#fff;background-image:url("../img/TealAquaWaveBackground.png");
+body{background-color:#fff;background-image:url("https://drive.google.com/thumbnail?id=1XunVlNaghP42mjYiEEJK7pS5wsDfx_lr&sz=w1672");
   background-position:center top;background-repeat:no-repeat;background-attachment:fixed;
   background-size:cover}
 
@@ -34,7 +34,7 @@ body{background-color:#fff;background-image:url("../img/TealAquaWaveBackground.p
 
 #wrapper #header{width:min(100%,960px) !important;height:min(300px,31.25vw) !important;
   max-height:none !important;margin:0 auto;padding-top:0 !important;box-sizing:border-box;
-  aspect-ratio:960 / 300;background-image:url("../img/CedarParkTyphoonsSwimBanner_960px.png") !important;
+  aspect-ratio:960 / 300;background-image:url("https://drive.google.com/thumbnail?id=1N8OwypIPSC25m4vhrNyouqfWqFi-NChh&sz=w960") !important;
   background-position:center top;background-repeat:no-repeat;background-size:contain}
 
 #wrapper #navigation{width:min(930px,calc(100% - 32px));height:auto;min-height:68px;
