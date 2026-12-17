@@ -65,6 +65,48 @@
       }
     });
     if (container.tagName === "FORM") container.addEventListener("submit", submit);
+
+    var privacyLink = container.querySelector("#typhoons-privacy-link");
+    var privacyModal = container.querySelector("#typhoons-privacy-notice");
+    if (privacyLink || privacyModal) {
+      var closeButton = privacyModal && privacyModal.querySelector("#typhoons-privacy-close");
+      if (!privacyLink || !privacyModal || !closeButton) {
+        console.error("Mailing list privacy notice controls are missing.");
+        return;
+      }
+
+      function closePrivacy() {
+        privacyModal.hidden = true;
+        privacyLink.focus();
+      }
+
+      privacyLink.addEventListener("click", function (event) {
+        event.preventDefault();
+        privacyModal.hidden = false;
+        closeButton.focus();
+      });
+      closeButton.addEventListener("click", closePrivacy);
+      privacyModal.addEventListener("click", function (event) {
+        if (event.target === privacyModal) closePrivacy();
+      });
+      privacyModal.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          closePrivacy();
+        } else if (event.key === "Tab") {
+          var focusable = privacyModal.querySelectorAll('a[href], button:not([disabled])');
+          var first = focusable[0];
+          var last = focusable[focusable.length - 1];
+          if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+          } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+          }
+        }
+      });
+    }
   }
 
   if (document.readyState === "loading") {
