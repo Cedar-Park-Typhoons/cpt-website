@@ -75,11 +75,15 @@
         return;
       }
 
+      var privacyParent = privacyModal.parentNode;
+      var privacyNextSibling = privacyModal.nextSibling;
+
       function closePrivacy() {
         privacyModal.hidden = true;
         if (privacyModal.hasAttribute("data-center-on-form")) {
           window.removeEventListener("resize", centerPrivacy);
           window.removeEventListener("scroll", centerPrivacy, true);
+          privacyParent.insertBefore(privacyModal, privacyNextSibling);
         }
         privacyLink.focus();
       }
@@ -99,6 +103,12 @@
 
       privacyLink.addEventListener("click", function (event) {
         event.preventDefault();
+        if (privacyModal.hasAttribute("data-center-on-form")) {
+          var formStyle = window.getComputedStyle(container);
+          privacyModal.style.fontFamily = formStyle.fontFamily;
+          privacyModal.style.fontSize = formStyle.fontSize;
+          document.body.appendChild(privacyModal);
+        }
         privacyModal.hidden = false;
         if (privacyModal.hasAttribute("data-center-on-form")) {
           centerPrivacy();
