@@ -77,12 +77,34 @@
 
       function closePrivacy() {
         privacyModal.hidden = true;
+        if (privacyModal.hasAttribute("data-center-on-form")) {
+          window.removeEventListener("resize", centerPrivacy);
+          window.removeEventListener("scroll", centerPrivacy, true);
+        }
         privacyLink.focus();
+      }
+
+      function centerPrivacy() {
+        var card = privacyModal.firstElementChild;
+        var formRect = container.getBoundingClientRect();
+        var modalRect = privacyModal.getBoundingClientRect();
+        var cardWidth = card.getBoundingClientRect().width;
+        var modalStyle = window.getComputedStyle(privacyModal);
+        var paddingLeft = parseFloat(modalStyle.paddingLeft);
+        var paddingRight = parseFloat(modalStyle.paddingRight);
+        var left = formRect.left + formRect.width / 2 - modalRect.left - cardWidth / 2;
+        left = Math.max(paddingLeft, Math.min(left, modalRect.width - paddingRight - cardWidth));
+        card.style.marginLeft = (left - paddingLeft) + "px";
       }
 
       privacyLink.addEventListener("click", function (event) {
         event.preventDefault();
         privacyModal.hidden = false;
+        if (privacyModal.hasAttribute("data-center-on-form")) {
+          centerPrivacy();
+          window.addEventListener("resize", centerPrivacy);
+          window.addEventListener("scroll", centerPrivacy, true);
+        }
         closeButton.focus();
       });
       closeButton.addEventListener("click", closePrivacy);
