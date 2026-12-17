@@ -1,0 +1,80 @@
+.typhoons-reg-form,
+.typhoons-reg-form * {
+  box-sizing: border-box;
+}
+
+.typhoons-reg-form {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #015944;
+  background-color: #FFFFFF;
+  border: 1px solid #93BD9E;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 25px -5px rgba(1, 89, 68, 0.1), 0 8px 10px -6px rgba(1, 89, 68, 0.08);
+}
+
+/* Decorative wave accent bar using the palette */
+.typhoons-reg-form .typhoons-wave-banner,
+.typhoons-notice-modal .typhoons-wave-banner {
+  background: linear-gradient(90deg, #015944 0%, #127350 38%, #6CD7BF 72%, #60D8E8 100%);
+}
+
+/* Smooth focus rings for accessibility */
+.typhoons-reg-form .form-control:focus {
+  outline: none;
+  border-color: #127350;
+  box-shadow: 0 0 0 3px rgba(18, 115, 80, 0.22);
+}
+
+/* Pill chip styling for optional age-group interests */
+.typhoons-reg-form .interest-chip input:checked + span {
+  background-color: #015944;
+  color: #FFFFFF;
+  border-color: #015944;
+  box-shadow: 0 2px 6px rgba(1, 89, 68, 0.22);
+}
+
+.typhoons-reg-form .interest-chip input:focus-visible + span {
+  outline: 3px solid #60D8E8;
+  outline-offset: 2px;
+}
+
+/* Submit button hover elevation */
+.typhoons-reg-form .btn-typhoons,
+.typhoons-notice-modal .btn-typhoons {
+  background: linear-gradient(135deg, #015944 0%, #127350 100%);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.typhoons-reg-form .btn-typhoons:hover,
+.typhoons-notice-modal .btn-typhoons:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px -6px rgba(1, 89, 68, 0.42);
+  filter: brightness(1.03);
+}
+
+.typhoons-reg-form .btn-typhoons:active,
+.typhoons-notice-modal .btn-typhoons:active {
+  transform: translateY(0);
+}
+
+/* Scoped pop-up modal styling */
+.typhoons-notice-modal,
+.typhoons-notice-modal * {
+  box-sizing: border-box;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.typhoons-notice-modal .modal-panel-enter {
+  animation: modalFadeIn 0.18s ease-out forwards;
+}
