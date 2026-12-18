@@ -29,10 +29,53 @@
     email.dataset.mailingListBound = "true";
     button.type = "button";
 
+    var widgetContainer = container.querySelector("#typhoons-turnstile");
+    var widgetId;
+    var turnstileToken = "";
+
+    function renderTurnstile() {
+      try {
+        widgetId = window.turnstile.render(widgetContainer, {
+          sitekey: "0x4AAAAAAG1ANKYY0FLdO9i2",
+          action: "signup",
+          size: "compact",
+          callback: function (token) { turnstileToken = token; },
+          "expired-callback": function () { turnstileToken = ""; },
+          "error-callback": function () {
+            turnstileToken = "";
+            message.textContent = "Verification could not be completed. Please try again.";
+          }
+        });
+      } catch (error) {
+        console.error("Could not initialize Turnstile:", error);
+        message.textContent = "Verification could not be loaded. Please reload the page.";
+      }
+    }
+
+    if (!widgetContainer) {
+      message.textContent = "Verification is not configured. Please contact the team.";
+      console.error("Mailing list verification container is missing.");
+    } else if (window.turnstile) {
+      renderTurnstile();
+    } else {
+      var turnstileScript = document.createElement("script");
+      turnstileScript.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+      turnstileScript.onload = renderTurnstile;
+      turnstileScript.onerror = function () {
+        message.textContent = "Verification could not be loaded. Please reload the page.";
+        console.error("Could not load Turnstile.");
+      };
+      document.head.appendChild(turnstileScript);
+    }
+
     async function submit(event) {
       event.preventDefault();
       if (button.disabled) return;
       if (!email.reportValidity() || !consent.reportValidity()) return;
+      if (!turnstileToken) {
+        message.textContent = "Please complete the verification before signing up.";
+        return;
+      }
 
       button.disabled = true;
       message.textContent = "Submitting...";
@@ -40,7 +83,7 @@
         var response = await fetch(endpoint.href, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ email: email.value, consent: consent.checked })
+          body: JSON.stringify({ email: email.value, consent: consent.checked, turnstileToken: turnstileToken })
         });
         var result = await response.json();
         if (!response.ok || result.ok !== true) {
@@ -53,6 +96,15 @@
       } catch (error) {
         message.textContent = "Could not confirm your signup. Please try again or contact the team.";
       } finally {
+        turnstileToken = "";
+        if (widgetId !== undefined) {
+          try {
+            window.turnstile.reset(widgetId);
+          } catch (error) {
+            console.error("Could not reset Turnstile:", error);
+            message.textContent += " Please reload the page before trying again.";
+          }
+        }
         button.disabled = false;
       }
     }
