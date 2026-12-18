@@ -39,7 +39,7 @@
         widgetId = window.turnstile.render(widgetContainer, {
           sitekey: "0x4AAAAAAG1ANKYY0FLdO9i2",
           action: "signup",
-          size: "compact",
+          size: "normal",
           theme: "light",
           callback: function (token) { turnstileToken = token; },
           "expired-callback": function () { turnstileToken = ""; },
