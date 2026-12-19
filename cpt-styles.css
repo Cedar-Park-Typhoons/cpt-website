@@ -19,9 +19,18 @@ p {
   margin: 5px 0;
 }
 
+#typhoons-mailing-email::placeholder {
+  color  : #6b6b6b;
+  opacity: 1
+}
+
+#typhoons-mailing-email:focus::placeholder {
+  opacity: 0
+}
+
 body {
   background-color     : #fff;
-  background-image     : url("https://drive.google.com/thumbnail?id=1XunVlNaghP42mjYiEEJK7pS5wsDfx_lr&sz=w1920");
+  background-image     : url("../img/TealAquaWaveBackground.png");
   background-position  : center top;
   background-repeat    : no-repeat;
   background-attachment: fixed;
@@ -95,7 +104,7 @@ body {
   padding-top        : 0 !important;
   box-sizing         : border-box;
   aspect-ratio       : 960 / 300;
-  background-image   : url("https://assets.cedarparktyphoons.org/CedarParkTyphoonsBanner_transparent.svg") !important;
+  background-image   : url("../img/CedarParkTyphoonsBanner_transparent.svg") !important;
   background-position: center top;
   background-repeat  : no-repeat;
   background-size    : contain
@@ -120,7 +129,7 @@ body {
   width        : min(930px, calc(100% - 32px));
   height       : auto;
   min-height   : 68px;
-  margin       : 24px auto 30px;
+  margin       : 0 auto 0;
   background   : transparent !important;
   border       : 0;
   border-radius: 0;
