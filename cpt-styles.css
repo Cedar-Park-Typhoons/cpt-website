@@ -400,10 +400,16 @@ body {
 
 #wrapper .sm-menu #sm-admin-menu {
   width      : min(300px, 85vw) !important;
+  right      : calc(0px - min(300px, 85vw) - 40px);
+  box-sizing : border-box;
   padding    : 0 0 24px;
   background : var(--sand) !important;
   border-left: 1px solid var(--sage);
   box-shadow : -8px 0 24px rgba(var(--cedar-green-rgb), .2)
+}
+
+#wrapper.admin-is-open .sm-menu #sm-admin-menu {
+  right: 0
 }
 
 #wrapper .sm-menu #sm-admin-menu li.admin-menu-container {
