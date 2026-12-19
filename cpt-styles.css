@@ -335,7 +335,6 @@ body {
   background: transparent
 }
 
-#wrapper #mobile-admin-trigger,
 #wrapper #mobile-nav-trigger {
   top            : 12px !important;
   z-index        : 110 !important;
@@ -360,14 +359,12 @@ body {
   left: 12px !important
 }
 
-#wrapper #mobile-admin-trigger #mobile-admin-trigger-icon,
 #wrapper #mobile-nav-trigger #mobile-nav-trigger-icon {
   color      : #fff !important;
   font-size  : 26px;
   line-height: 1
 }
 
-#wrapper #mobile-admin-trigger:hover,
 #wrapper #mobile-nav-trigger:hover {
   background: var(--cedar-green) !important
 }
