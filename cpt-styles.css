@@ -21,7 +21,7 @@ p {
 
 body {
   background-color     : #fff;
-  background-image     : url("../img/TealAquaWaveBackground.png");
+  background-image     : url("https://drive.google.com/thumbnail?id=1XunVlNaghP42mjYiEEJK7pS5wsDfx_lr&sz=w960");
   background-position  : center top;
   background-repeat    : no-repeat;
   background-attachment: fixed;
@@ -88,7 +88,7 @@ body {
   padding-top        : 0 !important;
   box-sizing         : border-box;
   aspect-ratio       : 960 / 300;
-  background-image   : url("../img/CedarParkTyphoonsSwimBanner_960px.png") !important;
+  background-image   : url("https://drive.google.com/thumbnail?id=1N8OwypIPSC25m4vhrNyouqfWqFi-NChh&sz=w960") !important;
   background-position: center top;
   background-repeat  : no-repeat;
   background-size    : contain
