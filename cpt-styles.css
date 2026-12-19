@@ -51,8 +51,15 @@ body {
 }
 
 #wrapper #container .snippet_collection .snippet {
-  border    : 1px solid var(--sand);
+  border    : 1px solid var(--sand) !important;
   box-shadow: 0 4px 12px rgba(var(--cedar-green-rgb), .08)
+}
+
+#wrapper #container .snippet_collection .snippet.cpt-no-border,
+#wrapper #container .snippet_collection .snippet:has(> div > .faux_padding > .snippet_main > .cpt-no-border),
+#wrapper #container .snippet_collection .snippet:has(> div > .faux_padding > .snippet_main > div > .cpt-no-border) {
+  border    : none !important;
+  box-shadow: none
 }
 
 #wrapper #container .snippet_collection .snippet .faux_padding {
@@ -118,6 +125,10 @@ body {
   border       : 0;
   border-radius: 0;
   box-shadow   : none
+}
+
+#wrapper #container #secondary_navigation {
+  display: none !important
 }
 
 #wrapper #navigation>ul {
