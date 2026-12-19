@@ -94,6 +94,21 @@ body {
   background-size    : contain
 }
 
+@media (min-width: 1024px) {
+  #wrapper::before {
+    content: "";
+    display: table
+  }
+
+  #wrapper #header {
+    margin-top: 30px
+  }
+
+  #wrapper #header #top_nav_bar {
+    transform: translateY(-30px)
+  }
+}
+
 #wrapper #navigation {
   width        : min(930px, calc(100% - 32px));
   height       : auto;
