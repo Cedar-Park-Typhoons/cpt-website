@@ -181,6 +181,11 @@ body {
   transition   : background-color .15s ease
 }
 
+#wrapper #navigation>ul#main_navigation>li:empty,
+#wrapper #sm-navigation>ul#sm-main_navigation>li:empty {
+  display: none
+}
+
 #wrapper #navigation>ul>li>a {
   display        : flex;
   min-height     : 48px;
