@@ -552,13 +552,20 @@ body {
   }
 
   #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a {
-    box-sizing   : border-box;
-    min-height   : 44px;
-    padding      : 11px 40px 11px 14px;
-    border-radius: 11px;
-    font-size    : 16px;
-    font-weight  : 600;
-    line-height  : 22px
+    box-sizing            : border-box;
+    width                 : calc(100% - 20px);
+    min-height            : 44px;
+    margin                : 8px 10px 6px;
+    padding               : 11px 40px 11px 14px;
+    background            : #fff0c2;
+    border                : 1px solid rgba(101, 65, 0, .2);
+    border-radius         : 9px;
+    color                 : #654100 !important;
+    font-size             : 16px;
+    font-weight           : 600;
+    line-height           : 22px;
+    text-decoration       : underline;
+    text-underline-offset : 3px
   }
 
   #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a.indicator {
@@ -566,7 +573,14 @@ body {
   }
 
   #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a.indicator:before {
-    color: #0e5a46
+    color: #654100
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a:hover,
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a:focus,
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li.active>a {
+    background: #ffe5a0;
+    color     : #654100 !important
   }
 
   #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>ul.sub-pages {
@@ -587,7 +601,7 @@ body {
     line-height  : 20px
   }
 
-  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map li.active>a {
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>ul.sub-pages>li.active>a {
     background: rgba(126, 209, 195, .25)
   }
 
