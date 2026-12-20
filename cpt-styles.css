@@ -511,6 +511,115 @@ body {
   color     : var(--cedar-green) !important
 }
 
+@media (max-width: 1023px) {
+  #wrapper .sm-menu #sm-navigation,
+  #wrapper .sm-menu #sm-admin-menu {
+    box-sizing: border-box;
+    background: #f7f3eb !important;
+    border    : 1px solid rgba(14, 90, 70, .16);
+    box-shadow: 0 8px 28px rgba(14, 90, 70, .22)
+  }
+
+  #wrapper .sm-menu #sm-navigation {
+    border-radius: 0 18px 18px 0
+  }
+
+  #wrapper .sm-menu #sm-admin-menu {
+    border-radius: 18px 0 0 18px
+  }
+
+  #wrapper .sm-menu #sm-navigation:before {
+    padding       : 18px 20px;
+    color         : #fff;
+    font-weight   : 700;
+    letter-spacing: .08em
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map {
+    box-sizing: border-box;
+    width     : 100%;
+    padding   : 12px
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li {
+    box-sizing   : border-box;
+    width        : 100%;
+    margin       : 0 0 10px;
+    background   : #fff;
+    border       : 1px solid rgba(14, 90, 70, .12);
+    border-radius: 12px;
+    box-shadow   : 0 3px 10px rgba(14, 90, 70, .07)
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a {
+    box-sizing   : border-box;
+    min-height   : 44px;
+    padding      : 11px 40px 11px 14px;
+    border-radius: 11px;
+    font-size    : 16px;
+    font-weight  : 600;
+    line-height  : 22px
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a.indicator {
+    padding: 11px 40px 11px 14px !important
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>a.indicator:before {
+    color: #0e5a46
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>ul.sub-pages {
+    box-sizing   : border-box;
+    width        : auto;
+    margin       : 0 10px 10px;
+    padding      : 3px;
+    background   : #f2f8f5;
+    border-radius: 10px
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map>li>ul.sub-pages>li>a {
+    box-sizing   : border-box;
+    min-height   : 44px;
+    padding      : 12px;
+    border-radius: 8px;
+    font-size    : 15px;
+    line-height  : 20px
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map li.active>a {
+    background: rgba(126, 209, 195, .25)
+  }
+
+  #wrapper .sm-menu #sm-admin-menu li.admin-menu-container>span.admin-menu-header {
+    border-radius: 16px 0 0 0
+  }
+
+  #wrapper .sm-menu #sm-admin-menu li.admin-menu-container li.admin-menu-group {
+    margin       : 12px 12px 4px;
+    padding      : 9px 12px;
+    background   : #e1f1ea !important;
+    border       : 0;
+    border-radius: 9px;
+    color        : #0e5a46 !important
+  }
+
+  #wrapper .sm-menu #sm-admin-menu li.admin-menu-container a {
+    box-sizing   : border-box;
+    min-height   : 44px;
+    margin       : 2px 12px;
+    padding      : 11px 12px;
+    border       : 0;
+    border-radius: 9px
+  }
+
+  #wrapper .sm-menu #sm-navigation ul#sm-main_navigation.site-map a:focus-visible,
+  #wrapper .sm-menu #sm-admin-menu li.admin-menu-container a:focus-visible {
+    outline       : 2px solid #0e5a46;
+    outline-offset: -2px
+  }
+}
+
 .draft-banner {
   position      : sticky;
   top           : 0;
@@ -616,13 +725,13 @@ body {
 
 /* The snippet collection ID identifies the home page, not its subpages. */
 .draft-team-photo,
-#wrapper #container:has(#snippet_collection_1161)::before {
+#wrapper #container:has(#snippet_collection_895825)::before {
   display: block;
   width  : 100vw;
   margin : 0 0 22px calc(50% - 50vw)
 }
 
-#wrapper #container:has(#snippet_collection_1161)::before {
+#wrapper #container:has(#snippet_collection_895825)::before {
   content        : "";
   aspect-ratio   : 1080 / 392;
   background     : url("https://drive.google.com/thumbnail?id=1PotGZeLu1mhTW9Ct9y_b5ZWc2-6-3m-8&sz=w1080") center / 100% 100% no-repeat
@@ -630,7 +739,7 @@ body {
 
 @media (min-width: 1024px) {
   .draft-team-photo,
-  #wrapper #container:has(#snippet_collection_1161)::before {
+  #wrapper #container:has(#snippet_collection_895825)::before {
     width        : 100%;
     margin-left  : 0;
     border-radius: 5px;
