@@ -90,6 +90,10 @@ body {
   color  : var(--ink)
 }
 
+#wrapper #container .snippet_main p {
+  margin: 0 0 10px 0
+}
+
 #wrapper #container .main_snippet,
 #wrapper #container .snippet_main {
   padding-left : 5px;
