@@ -30,7 +30,7 @@ p {
 
 body {
   background-color     : #fff;
-  background-image     : url("https://drive.google.com/thumbnail?id=1XunVlNaghP42mjYiEEJK7pS5wsDfx_lr&sz=w1920");
+  background-image     : url("https://assets.cedarparktyphoons.org/CedarParkTyphoonsBanner_transparent.svg");
   background-position  : center top;
   background-repeat    : no-repeat;
   background-attachment: fixed;
@@ -108,6 +108,13 @@ body {
   background-position: center top;
   background-repeat  : no-repeat;
   background-size    : contain
+}
+
+@media (max-width: 1023px) {
+  #wrapper #header {
+    height      : auto !important;
+    aspect-ratio: 2165 / 1230
+  }
 }
 
 @media (min-width: 1024px) {
