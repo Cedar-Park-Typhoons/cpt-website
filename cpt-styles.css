@@ -605,23 +605,20 @@ body {
   margin   : 0
 }
 
-.draft-team-photo,
-#wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
-  display: block;
-  width  : 100vw;
-  margin : 0 0 22px calc(50% - 50vw)
-}
-
-#wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
-  content        : "";
-  aspect-ratio   : 1080 / 392;
-  background     : url("https://drive.google.com/thumbnail?id=1PotGZeLu1mhTW9Ct9y_b5ZWc2-6-3m-8&sz=w1080") center / 100% 100% no-repeat
+.draft-team-photo {
+  width        : min(100%, 960px);
+  margin       : 0 auto 22px;
+  border       : 1px solid var(--sand);
+  border-radius: 6px;
+  box-shadow   : 0 8px 20px rgba(var(--cedar-green-rgb), .18);
+  overflow     : hidden
 }
 
 .draft-team-photo img {
-  display: block;
-  width  : 100%;
-  height : auto
+  display      : block;
+  width        : 100%;
+  height       : auto;
+  border-radius: inherit
 }
 
 .draft-hero-actions {
