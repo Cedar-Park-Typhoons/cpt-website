@@ -621,8 +621,14 @@ body {
 @media (min-width: 1024px) {
   .draft-team-photo,
   #wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
-    width      : 100%;
-    margin-left: 0
+    width        : 100%;
+    margin-left  : 0;
+    border-radius: 5px;
+    box-shadow   : 0 0 3px 3px rgba(0, 0, 0, .5)
+  }
+
+  .draft-team-photo img {
+    border-radius: inherit
   }
 }
 
