@@ -245,11 +245,11 @@ body {
   left         : 0;
   width        : 250px;
   margin       : 0;
-  padding      : 8px;
-  background   : var(--sand) !important;
-  border       : 1px solid var(--sage);
-  border-radius: 12px;
-  box-shadow   : 0 8px 18px rgba(var(--cedar-green-rgb), .22);
+  padding      : 3px;
+  background   : #f2f8f5 !important;
+  border       : 8px solid #fff;
+  border-radius: 14px;
+  box-shadow   : 0 0 0 1px rgba(14, 90, 70, .12), 0 8px 28px rgba(14, 90, 70, .22);
   overflow     : hidden
 }
 
@@ -266,27 +266,30 @@ body {
   margin       : 0;
   padding      : 0;
   border       : 0;
-  border-radius: 7px;
+  border-radius: 8px;
   text-align   : left
 }
 
 #wrapper #navigation>ul>li>ul>li>a {
   display      : block;
-  padding      : 10px 12px;
-  border-radius: 7px;
-  color        : var(--cedar-green) !important;
-  font-size    : 14px;
+  padding      : 8px 12px;
+  border-radius: 8px;
+  color        : #0e5a46 !important;
+  font-size    : 15px;
   line-height  : 1.35;
   white-space  : normal
 }
 
-#wrapper #navigation>ul>li>ul>li:hover {
-  background: var(--aqua)
+#wrapper #navigation>ul>li>ul>li>a:hover,
+#wrapper #navigation>ul>li>ul>li>a:focus-visible {
+  background     : #ffe5a0;
+  color          : #654100 !important;
+  text-decoration: none
 }
 
-#wrapper #navigation>ul>li>ul>li:hover>a {
-  color          : var(--cedar-green) !important;
-  text-decoration: none
+#wrapper #navigation>ul>li>ul>li>a:focus-visible {
+  outline       : 2px solid #0e5a46;
+  outline-offset: -2px
 }
 
 #wrapper #header #top_nav_bar {
