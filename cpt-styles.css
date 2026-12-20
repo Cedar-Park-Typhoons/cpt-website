@@ -605,14 +605,15 @@ body {
   margin   : 0
 }
 
+/* The snippet collection ID identifies the home page, not its subpages. */
 .draft-team-photo,
-#wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
+#wrapper #container:has(#snippet_collection_1161)::before {
   display: block;
   width  : 100vw;
   margin : 0 0 22px calc(50% - 50vw)
 }
 
-#wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
+#wrapper #container:has(#snippet_collection_1161)::before {
   content        : "";
   aspect-ratio   : 1080 / 392;
   background     : url("https://drive.google.com/thumbnail?id=1PotGZeLu1mhTW9Ct9y_b5ZWc2-6-3m-8&sz=w1080") center / 100% 100% no-repeat
@@ -620,7 +621,7 @@ body {
 
 @media (min-width: 1024px) {
   .draft-team-photo,
-  #wrapper:has(#main_navigation > li.active > a[href="/"]) #container::before {
+  #wrapper #container:has(#snippet_collection_1161)::before {
     width        : 100%;
     margin-left  : 0;
     border-radius: 5px;
@@ -681,31 +682,30 @@ body {
   margin               : 0 0 22px
 }
 
-#wrapper #container a.draft-card {
+#wrapper #container .draft-card {
   display        : block;
   background     : #fff;
   border         : 1px solid var(--sand);
   border-top     : 4px solid var(--forest-green);
   border-radius  : 6px;
   padding        : 20px 22px;
-  text-decoration: none !important;
   color          : var(--ink) !important;
   font-style     : normal !important
 }
 
-#wrapper #container a.draft-card h3 {
+#wrapper #container .draft-card h3 {
   margin    : 0 0 8px;
   color     : var(--cedar-green) !important;
   font-size : 1.15em;
   font-style: normal
 }
 
-#wrapper #container a.draft-card p {
+#wrapper #container .draft-card p {
   margin: 0 0 12px;
   color : var(--ink) !important
 }
 
-#wrapper #container a.draft-card .draft-card-link {
+#wrapper #container .draft-card .draft-card-link {
   font-weight: 600;
   color      : var(--forest-green) !important;
   font-style : normal
